@@ -23,5 +23,3 @@ My favourite kinds of games are roguelikes/roguelites, as well as high octane ac
 
 </details>
 
-***
-
