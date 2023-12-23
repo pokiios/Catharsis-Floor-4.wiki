@@ -1,6 +1,6 @@
 # Hi! Welcome to Catharsis: Floor 4!
 
-Hi! This is where I'll be keeping things like documentation and writing about my progress making this game!
+Hi! This is where I'll be keeping things like documentation and writing about my progress making this game! Click the drop downs below to learn more about the general ideas of the game, and for more information on the process, look lower down!
 
 <details>
 <summary> About Project </summary>
@@ -20,3 +20,6 @@ Hi! I'm Leah, an Abertay University student in her 3rd year of her Computer Game
 My favourite kinds of games are roguelikes/roguelites, as well as high octane action games!
 
 </details>
+
+***
+
